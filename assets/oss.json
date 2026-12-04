@@ -101,13 +101,13 @@
     }
   ],
   "stars": {
-    "ChromeDevTools/chrome-devtools-mcp": 60347,
-    "curl/curl": 43792,
-    "modelcontextprotocol/csharp-sdk": 4672,
-    "mozilla/pdf.js": 54236,
-    "puppeteer/puppeteer": 95939,
-    "tailwindlabs/tailwindcss": 99117,
-    "webpack/webpack": 66026
+    "ChromeDevTools/chrome-devtools-mcp": 60436,
+    "curl/curl": 43817,
+    "modelcontextprotocol/csharp-sdk": 4671,
+    "mozilla/pdf.js": 54241,
+    "puppeteer/puppeteer": 95942,
+    "tailwindlabs/tailwindcss": 99135,
+    "webpack/webpack": 66032
   },
   "review": 2
 }
