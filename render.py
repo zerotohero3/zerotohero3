@@ -370,6 +370,10 @@ def index(theme):
 USER = "zerotohero3"
 EXCLUDE = ["digitalinnovationone"]  # owners whose PRs are course exercises, not contributions
 HIDE = set()  # "owner/repo#123" to leave a single PR out
+# Repos that turned pull requests off (now a read-only mirror, say): GitHub then
+# drops every PR there from the API and from search, merged ones included. What
+# landed is still on the default branch, as commits by USER titled "... (#123)".
+NO_PRS = ["ChromeDevTools/chrome-devtools-mcp"]
 QUERY = f"is:pr author:{USER} -user:{USER} " + " ".join(f"-user:{u}" for u in EXCLUDE)
 
 
@@ -421,6 +425,23 @@ def landed(repo, number):
     return closes[-1]["created_at"]
 
 
+def mirrored(repo):
+    """Merged PRs to a repo in NO_PRS, read back from the commits they left on its
+    default branch. The commit date stands in for the merge date, now gone."""
+    prs = []
+    for c in api(f"repos/{repo}/commits?author={USER}&per_page=100"):
+        m = re.fullmatch(r"(.+) \(#(\d+)\)", c["commit"]["message"].split("\n")[0])
+        if not m or f"{repo}#{m[2]}" in HIDE:
+            continue
+        stats = api(f"repos/{repo}/commits/{c['sha']}")["stats"]
+        prs.append(dict(
+            repo=repo, number=int(m[2]), title=code_spans(m[1]),
+            diff=[stats["additions"], stats["deletions"]], merged=c["commit"]["committer"]["date"],
+            via="commit",
+        ))
+    return prs
+
+
 @functools.cache
 def discover():
     snapshot = OUT / "oss.json"
@@ -439,6 +460,8 @@ def discover():
                 diff=[pr["additions"], pr["deletions"]], merged=when,
                 via="merge" if pr["merged_at"] else "commit",
             ))
+        seen = {(c["repo"], c["number"]) for c in prs}  # in case a repo turns PRs back on
+        prs += [c for repo in NO_PRS for c in mirrored(repo) if (repo, c["number"]) not in seen]
         data = dict(
             prs=sorted(prs, key=lambda c: c["merged"], reverse=True),
             stars={r: repo_info(r)["stargazers_count"] for r in sorted({c["repo"] for c in prs})},
@@ -494,7 +517,9 @@ def upstream():
         # PRs that landed as commits show as closed, not merged, in GitHub's search.
         state = "merged" if all(c.get("via") == "merge" for c in r["prs"]) else "closed"
         r["url"] = (
-            f"https://github.com/{r['name']}/pull/{r['prs'][0]['number']}"
+            f"https://github.com/{r['name']}/commits?author={USER}"  # no PR pages left to link
+            if r["name"] in NO_PRS
+            else f"https://github.com/{r['name']}/pull/{r['prs'][0]['number']}"
             if len(r["prs"]) == 1
             else f"https://github.com/{r['name']}/pulls?q=is%3Apr+is%3A{state}+author%3A{USER}"
         )

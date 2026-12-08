@@ -67,6 +67,28 @@
       "via": "commit"
     },
     {
+      "repo": "ChromeDevTools/chrome-devtools-mcp",
+      "number": 3357,
+      "title": "fix(network): start an empty request list for navigations without a request",
+      "diff": [
+        33,
+        3
+      ],
+      "merged": "2026-10-28T09:58:47Z",
+      "via": "commit"
+    },
+    {
+      "repo": "ChromeDevTools/chrome-devtools-mcp",
+      "number": 3338,
+      "title": "fix(console): stop resolving a cyclic `Error.cause` chain after 10 causes",
+      "diff": [
+        93,
+        14
+      ],
+      "merged": "2026-10-26T14:18:11Z",
+      "via": "commit"
+    },
+    {
       "repo": "modelcontextprotocol/csharp-sdk",
       "number": 1917,
       "title": "Fix dropped `notifications/cancelled` when a request is canceled",
@@ -79,11 +101,12 @@
     }
   ],
   "stars": {
-    "curl/curl": 43854,
-    "modelcontextprotocol/csharp-sdk": 4679,
-    "mozilla/pdf.js": 54253,
-    "puppeteer/puppeteer": 95944,
-    "tailwindlabs/tailwindcss": 99216,
+    "ChromeDevTools/chrome-devtools-mcp": 62117,
+    "curl/curl": 43856,
+    "modelcontextprotocol/csharp-sdk": 4680,
+    "mozilla/pdf.js": 54258,
+    "puppeteer/puppeteer": 95946,
+    "tailwindlabs/tailwindcss": 99225,
     "webpack/webpack": 66038
   },
   "review": 5
