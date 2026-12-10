@@ -74,8 +74,8 @@
         33,
         3
       ],
-      "merged": "2026-10-28T09:58:47Z",
-      "via": "commit"
+      "merged": "2026-10-28T10:02:34Z",
+      "via": "merge"
     },
     {
       "repo": "ChromeDevTools/chrome-devtools-mcp",
@@ -85,8 +85,8 @@
         93,
         14
       ],
-      "merged": "2026-10-26T14:18:11Z",
-      "via": "commit"
+      "merged": "2026-10-26T14:22:27Z",
+      "via": "merge"
     },
     {
       "repo": "modelcontextprotocol/csharp-sdk",
@@ -101,13 +101,13 @@
     }
   ],
   "stars": {
-    "ChromeDevTools/chrome-devtools-mcp": 62376,
-    "curl/curl": 43868,
-    "modelcontextprotocol/csharp-sdk": 4681,
-    "mozilla/pdf.js": 54260,
-    "puppeteer/puppeteer": 95949,
-    "tailwindlabs/tailwindcss": 99234,
-    "webpack/webpack": 66041
+    "ChromeDevTools/chrome-devtools-mcp": 63201,
+    "curl/curl": 43877,
+    "modelcontextprotocol/csharp-sdk": 4682,
+    "mozilla/pdf.js": 54269,
+    "puppeteer/puppeteer": 95958,
+    "tailwindlabs/tailwindcss": 99244,
+    "webpack/webpack": 66040
   },
   "review": 5
 }
