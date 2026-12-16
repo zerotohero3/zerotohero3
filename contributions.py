@@ -140,7 +140,7 @@ def entry(pr):
         if not re.fullmatch("[0-9a-f]{40}", pr["sha"]):
             raise ValueError("Invalid commit SHA")
         commit = f'https://github.com/{repo}/commit/{pr["sha"]}'
-        applied = f' <sup><a href="{commit}">commit</a></sup>'
+        applied = f' <sup>applied&nbsp;as&nbsp;<a href="{commit}">{pr["sha"][:7]}</a></sup>'
     description = NOTES.get(key(pr), html.escape(" ".join(pr["title"].split())))
     return f'<a href="{url}">#{number}</a> {description}{applied}'
 

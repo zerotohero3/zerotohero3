@@ -190,9 +190,10 @@ def hero(theme):
             doc.add(letter)
     coil(doc, 855, 230)
     doc.css.append("""
+    .bits{transform:translate(998px,45px) scale(.65) translate(-998px,-42px)}
     @media(max-width:420px){
       .letter{display:none}
-      .bits{transform:translate(545px,46px) scale(1.25) translate(-566px,-42px)}
+      .bits{transform:translate(597px,46px) scale(1.1) translate(-566px,-42px)}
       .right{transform:translateX(-85px)}
       .arrow{transform:translateX(-22px)}
       .motto{transform:translateY(486px) scale(1.16) translateY(-486px)}
@@ -237,13 +238,13 @@ def hero(theme):
 
 def heading(theme, count, projects):
     doc = Doc("upstream", f"Open source. {count} contributions to {projects} projects.", theme)
-    doc.add('<g class="section">', doc.text(sans, "Open source", -2, 59, 48, track=-.045), '</g>')
+    doc.add('<g class="section">', doc.text(sans, "Open source", -2, 59, 42, track=-.045), '</g>')
     stats = f"{count:02d} patches  /  {projects:02d} projects"
-    doc.add('<g class="stats">', doc.text(mono, stats, 998, 55, 24, "mute", anchor="end"), '</g>')
+    doc.add('<g class="stats">', doc.text(mono, stats, 998, 55, 19, "mute", anchor="end"), '</g>')
     doc.css.append("""
     @media(max-width:540px){
       .section{transform:translateY(59px) scale(1.38) translateY(-59px)}
-      .stats{transform:translate(1000px,55px) scale(1.45) translate(-1000px,-55px)}
+      .stats{transform:translate(1000px,55px) scale(1.83) translate(-1000px,-55px)}
     }""")
     doc.h = 78
     return doc

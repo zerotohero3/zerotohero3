@@ -18,8 +18,8 @@
 </picture></h2>
 
 <h3>curl</h3>
-<p><a href="https://github.com/curl/curl/pull/23684">#23684</a> Fixed a Digest authentication bug where <code>Area Restrita</code> worked and <code>Área Restrita</code> failed. <sup><a href="https://github.com/curl/curl/commit/4167063e52d2034701af0c234c7c94dc4dfd01f4">commit</a></sup><br>
-<a href="https://github.com/curl/curl/pull/23682">#23682</a> Stopped <code>--socks5 host:80</code> from silently connecting to port 1080. <sup><a href="https://github.com/curl/curl/commit/31c911efe5652725e930f4d2e60c9060e5f6646d">commit</a></sup></p>
+<p><a href="https://github.com/curl/curl/pull/23684">#23684</a> Fixed a Digest authentication bug where <code>Area Restrita</code> worked and <code>Área Restrita</code> failed. <sup>applied&nbsp;as&nbsp;<a href="https://github.com/curl/curl/commit/4167063e52d2034701af0c234c7c94dc4dfd01f4">4167063</a></sup><br>
+<a href="https://github.com/curl/curl/pull/23682">#23682</a> Stopped <code>--socks5 host:80</code> from silently connecting to port 1080. <sup>applied&nbsp;as&nbsp;<a href="https://github.com/curl/curl/commit/31c911efe5652725e930f4d2e60c9060e5f6646d">31c911e</a></sup></p>
 
 <h3>Puppeteer</h3>
 <p><a href="https://github.com/puppeteer/puppeteer/pull/15830">#15830</a> Added <code>Target.close()</code> to close popups and workers directly.</p>

@@ -42,7 +42,7 @@ class ProfileTests(unittest.TestCase):
             self.assertIn("3 contributions to 2 projects", updated)
             self.assertIn("/new/project/pull/1", updated)
             self.assertIn("Add feature", updated)
-            self.assertIn(f"/curl/curl/commit/{sha}", updated)
+            self.assertIn(f'applied&nbsp;as&nbsp;<a href="https://github.com/curl/curl/commit/{sha}">{sha[:7]}</a>', updated)
             self.assertLess(updated.index("/curl/curl/pull/2"), updated.index("/curl/curl/pull/1"))
             self.assertNotIn("Declined patch", updated)
             self.assertIn("3 contributions to 2 projects", (out / "upstream.dark.svg").read_text())

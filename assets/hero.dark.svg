@@ -1,7 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 532" width="1000" height="532" role="img" aria-label="zero → hero. Two bits apart. precision requires rupture."><title>zero → hero. Two bits apart. precision requires rupture.</title><style>.ink{fill:#F1EFEA}.mute{fill:#989FA9}.acc{fill:#FF592A}
+    .bits{transform:translate(998px,45px) scale(.65) translate(-998px,-42px)}
     @media(max-width:420px){
       .letter{display:none}
-      .bits{transform:translate(545px,46px) scale(1.25) translate(-566px,-42px)}
+      .bits{transform:translate(597px,46px) scale(1.1) translate(-566px,-42px)}
       .right{transform:translateX(-85px)}
       .arrow{transform:translateX(-22px)}
       .motto{transform:translateY(486px) scale(1.16) translateY(-486px)}
