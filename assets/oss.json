@@ -3,11 +3,7 @@
     {
       "repo": "puppeteer/puppeteer",
       "number": 15830,
-      "title": "feat: add `Target.close()`",
-      "diff": [
-        726,
-        22
-      ],
+      "title": "feat: add Target.close()",
       "merged": "2026-11-25T10:50:40Z",
       "via": "merge"
     },
@@ -15,10 +11,6 @@
       "repo": "mozilla/pdf.js",
       "number": 22417,
       "title": "Keep the stacks aligned on their top in `PSStackToTree`",
-      "diff": [
-        77,
-        16
-      ],
       "merged": "2026-11-06T20:28:09Z",
       "via": "merge"
     },
@@ -26,10 +18,6 @@
       "repo": "tailwindlabs/tailwindcss",
       "number": 20658,
       "title": "Don't crash on a `color-mix(…)` with a single color and no interpolation method",
-      "diff": [
-        37,
-        1
-      ],
       "merged": "2026-11-04T18:27:24Z",
       "via": "merge"
     },
@@ -37,10 +25,6 @@
       "repo": "webpack/webpack",
       "number": 23090,
       "title": "fix(cjs): build a CommonJS re-export of an ES module inside a cycle",
-      "diff": [
-        67,
-        4
-      ],
       "merged": "2026-11-03T09:22:25Z",
       "via": "merge"
     },
@@ -48,66 +32,38 @@
       "repo": "curl/curl",
       "number": 23684,
       "title": "digest: only percent-encode control codes in quoted values",
-      "diff": [
-        8,
-        7
-      ],
       "merged": "2026-11-02T13:41:26Z",
-      "via": "commit"
+      "via": "commit",
+      "sha": "4167063e52d2034701af0c234c7c94dc4dfd01f4"
     },
     {
       "repo": "curl/curl",
       "number": 23682,
       "title": "peer: use the given proxy port, fall back to the documented default",
-      "diff": [
-        76,
-        3
-      ],
       "merged": "2026-10-30T17:24:05Z",
-      "via": "commit"
+      "via": "commit",
+      "sha": "31c911efe5652725e930f4d2e60c9060e5f6646d"
     },
     {
       "repo": "ChromeDevTools/chrome-devtools-mcp",
       "number": 3357,
       "title": "fix(network): start an empty request list for navigations without a request",
-      "diff": [
-        33,
-        3
-      ],
       "merged": "2026-10-28T10:02:34Z",
       "via": "merge"
     },
     {
       "repo": "ChromeDevTools/chrome-devtools-mcp",
       "number": 3338,
-      "title": "fix(console): stop resolving a cyclic `Error.cause` chain after 10 causes",
-      "diff": [
-        93,
-        14
-      ],
+      "title": "fix(console): stop resolving a cyclic Error.cause chain after 10 causes",
       "merged": "2026-10-26T14:22:27Z",
       "via": "merge"
     },
     {
       "repo": "modelcontextprotocol/csharp-sdk",
       "number": 1917,
-      "title": "Fix dropped `notifications/cancelled` when a request is canceled",
-      "diff": [
-        94,
-        4
-      ],
+      "title": "Fix dropped notifications/cancelled when a request is canceled",
       "merged": "2026-10-22T21:05:33Z",
       "via": "merge"
     }
-  ],
-  "stars": {
-    "ChromeDevTools/chrome-devtools-mcp": 63721,
-    "curl/curl": 43824,
-    "modelcontextprotocol/csharp-sdk": 4690,
-    "mozilla/pdf.js": 54289,
-    "puppeteer/puppeteer": 95961,
-    "tailwindlabs/tailwindcss": 99168,
-    "webpack/webpack": 66011
-  },
-  "review": 5
+  ]
 }

@@ -5,9 +5,9 @@ name: render
 on:
   push:
     branches: [main]
-    paths: [render.py]
+    paths: [render.py, contributions.py, test_profile.py, .github/workflows/render.yml]
   schedule:
-    - cron: "17 21 * * *"  # daily, so live numbers (stars) never go stale
+    - cron: "17 21 * * *"  # check for new contributions daily
   workflow_dispatch:
 
 permissions:
@@ -22,8 +22,11 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install fonttools==4.66.1 uharfbuzz==0.56.3
+      - run: python -m unittest
       - id: build
-        run: echo "summary=$(python render.py)" >> "$GITHUB_OUTPUT"
+        run: |
+          summary=$(python render.py --refresh)
+          echo "summary=$summary" >> "$GITHUB_OUTPUT"
         env:
           GITHUB_TOKEN: ${{ github.token }}
       - run: |
